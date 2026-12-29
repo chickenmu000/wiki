@@ -20,6 +20,7 @@
 ## 펠
 
 * [펠 잡기](pal/capture.md)
+* [펠 종류](pal/species.md)
 * [펠 보관함 · 도감](pal/box-dex.md)
 * [작업장에서 일시키기](pal/stations.md)
 * [배고픔 · 피로 · 펠 침대](pal/care.md)
