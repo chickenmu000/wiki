@@ -10,6 +10,7 @@
 | 농부 | 요리 판매소 |
 | 대장장이 | [강화창](../rpg/upgrade.md) |
 | 화가 | [치장 랜덤박스](cosmetic-box.md) |
+| 나무꾼 | [가구 상점](furniture.md) |
 
 ## 판매 규칙
 
