@@ -6,5 +6,6 @@ site:
       key: wiki
       title: 치킨월드 위키
       path: wiki
+      default: true
       content:
         directory: ./docs
