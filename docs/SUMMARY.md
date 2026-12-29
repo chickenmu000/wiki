@@ -31,6 +31,7 @@
 
 * [마을](life/village.md)
 * [개척 레벨 · 연구소](life/pioneer-research.md)
+* [재료 아이템 · 장비 제작](life/materials.md)
 * [요리](life/cooking.md)
 * [낚시](life/fishing.md)
 * [소켓 인챈트](life/enchant.md)
