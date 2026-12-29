@@ -37,7 +37,9 @@
 * [일일 의뢰 · 업적](life/daily-achievements.md)
 * [유성우의 밤](life/meteor.md)
 * [떠돌이 상인](life/merchant.md)
-* [캠핑 · 악기 · 커플](life/social-fun.md)
+* [악기 연주](life/music.md)
+* [그림 그리기](life/painting.md)
+* [캠핑 · 커플](life/social-fun.md)
 * [그 밖의 편의 기능](life/utilities.md)
 
 ## 경제 · 꾸미기
