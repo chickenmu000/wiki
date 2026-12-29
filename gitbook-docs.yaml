@@ -1,0 +1,10 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: 치킨월드 위키
+  structure:
+    - type: space
+      key: wiki
+      title: 치킨월드 위키
+      path: wiki
+      content:
+        directory: ./docs
