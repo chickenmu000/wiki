@@ -44,6 +44,7 @@
 * [판매소 (상점)](economy/shop.md)
 * [거래 · 송금](economy/trade.md)
 * [치장 랜덤박스](economy/cosmetic-box.md)
+* [도구 스킨](economy/tool-skin.md)
 * [칭호 · 별명 · 데미지 스킨](economy/titles.md)
 
 ## 부록
