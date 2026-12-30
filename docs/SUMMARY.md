@@ -47,6 +47,7 @@
 
 * [판매소 (상점)](economy/shop.md)
 * [거래 · 송금](economy/trade.md)
+* [경매장](economy/auction.md)
 * [치장 랜덤박스](economy/cosmetic-box.md)
 * [도구 스킨](economy/tool-skin.md)
 * [가구 상점](economy/furniture.md)
