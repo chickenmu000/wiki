@@ -26,6 +26,7 @@
 * [배고픔 · 피로 · 펠 침대](pal/care.md)
 * [탑승 · 산책 · 쓰다듬기](pal/ride-walk.md)
 * [펠 원정](pal/expedition.md)
+* [펠 교배](pal/breeding.md)
 
 ## 생활
 
