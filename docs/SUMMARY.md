@@ -42,6 +42,7 @@
 * [떠돌이 상인](life/merchant.md)
 * [악기 연주](life/music.md)
 * [그림 그리기](life/painting.md)
+* [인기도](life/popularity.md)
 * [캠핑 · 커플](life/social-fun.md)
 * [그 밖의 편의 기능](life/utilities.md)
 
