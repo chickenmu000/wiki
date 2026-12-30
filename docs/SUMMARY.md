@@ -4,6 +4,7 @@
 
 ## 처음 시작하기
 
+* [가이드 퀘스트](start/guide.md)
 * [월드 안내](start/worlds.md)
 * [클라이언트 모드와 키](start/client-mod.md)
 * [기본 명령어](start/basics.md)
