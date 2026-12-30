@@ -40,7 +40,7 @@
 * [일일 의뢰 · 업적](life/daily-achievements.md)
 * [유성우의 밤](life/meteor.md)
 * [떠돌이 상인](life/merchant.md)
-* [악기 연주](life/music.md)
+* [악기 연주 · 버스킹](life/music.md)
 * [그림 그리기](life/painting.md)
 * [인기도](life/popularity.md)
 * [캠핑 · 커플](life/social-fun.md)
